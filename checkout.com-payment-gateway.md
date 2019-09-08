@@ -1,5 +1,3 @@
-# checkout.com payment gateway documentation
-
 ## The approach 
 
 I solved this task as it a separate, closed service which has a single inbound interface, the WebApi and has communicates with one external service, the Acquiring Bank, via the IBankClient interface.
