@@ -40,4 +40,6 @@ The GitHub repo is plugged in into Appveyor to build the solution, into CodeCov 
 
 * [ ] Data storage
 
-* [ ] Anything else you feel may benefit your solution from a technical perspective.
+* [x] Anything else you feel may benefit your solution from a technical perspective.
+
+There not a single word about unit tests in the challenge statement, so probably the unit tests may fit this section
