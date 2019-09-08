@@ -22,7 +22,7 @@ Sample request
 }
 ```
 
-Sample Response
+Sample response
 
 ```json
 {
