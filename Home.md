@@ -6,7 +6,9 @@ I solved this task as it a separate, closed service which has a single inbound i
 
 To make the life easier and not get lost in the details, the mock implementation of the IBankClient will successfully accept every request if the requested amount is between 0.01 and 100 units and will not if it's out of this range.
 
-The solution can be broken down to two parts, the [PaymentGateway.WebApi](PaymentGateway.WebApi) and the [PaymentGateway.Service](PaymentGateway.Service)
+The solution can be broken down into two parts, the [PaymentGateway.WebApi](PaymentGateway.WebApi) and the [PaymentGateway.Service](PaymentGateway.Service)
+
+I've tried to keep the solution as simple as possible and use SRP. 
 
 ## Extra mile bonus points
 
