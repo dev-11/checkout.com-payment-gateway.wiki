@@ -16,7 +16,7 @@ I've tried to keep the solution as simple as possible and use SRP.
 
 * [x] Application metrics
 
-Default application metrics are available at the `/metrics` url in json
+Default application metrics are available at the `/metrics` url in json, in the `/metrics-text` in text, and the `/env` will show the environment information.
 
 * [ ] Containerization
 
