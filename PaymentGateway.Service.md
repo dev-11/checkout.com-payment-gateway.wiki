@@ -8,7 +8,7 @@ Responsibility: Control the flow inside the service to implement the solution it
 
 ##### `IRepository` and its implementation
 
-Responsibility: Write and read from a repository an `IDictionary<Guid, Payment>` in the implementation.
+Responsibility: Write and read from a repository, which is an `IDictionary<Guid, Payment>` in the implementation.
 
 ##### `IBankClient` and its mock implementation 
 
