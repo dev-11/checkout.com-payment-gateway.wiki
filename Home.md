@@ -39,7 +39,7 @@ As this is a "POC", I used swagger to make the browser based api calls convenien
 
 * [x] Build script / CI
 
-The GitHub repo is plugged in into Appveyor to build the solution, into CodeCov to see the code coverage, and into SonarCloud for quality gate purposes.  
+The GitHub repo is plugged in into Appveyor to build the solution, into CodeCov to see the code coverage, and into SonarCloud for quality gate purposes (code coverage is disabled in SonarCloud).  
   
 [![Build status](https://ci.appveyor.com/api/projects/status/0c48aa6eqmtx51ny?svg=true)](https://ci.appveyor.com/project/dev-11/checkout-com-payment-gateway) 
 [![codecov](https://codecov.io/gh/dev-11/checkout.com-payment-gateway/branch/master/graph/badge.svg)](https://codecov.io/gh/dev-11/checkout.com-payment-gateway) 
