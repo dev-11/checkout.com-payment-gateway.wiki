@@ -29,9 +29,9 @@ Default application metrics are available at the `/metrics` url in json, in the 
 
 * [ ] Containerization
 
-* [ ] Authentication
+* [X] Authentication
 
-Would be nice to have a bearer token with auth0.
+Bearer token based authentication added to solution and also to swagger UI
 
 * [x] API client
 
