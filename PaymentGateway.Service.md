@@ -1,6 +1,6 @@
 # Approach
 
-In my solution the responsibility of the `PaymentGateway.Service` is to communicate with the client of the bank, save the `Payments` and communicate with the `PaymentGateway.WebApi`. Because the whole solution is a closed world, there is no validation inside the service, because when the `WebApi` calls the `Service` there should be no incorrect data. Every validation is happening at the entry point of system, in the `WebApi`
+In my solution the responsibility of the `PaymentGateway.Service` is to communicate with the client of the bank, save the `Payments` and communicate with the `PaymentGateway.WebApi`. The whole solution is a closed world, there is no validation inside the service, because when the `WebApi` calls the `Service` there should be no incorrect data. Every validation is happening at the entry point of system, in the `WebApi`
 
 ##### `IPaymentService` and its implementation
 
