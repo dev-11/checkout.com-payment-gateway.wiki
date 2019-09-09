@@ -1,6 +1,6 @@
 # Approach
 
-In my solution the responsibility of the `PaymentGateway.WebApi` is to expose the `Service` to the outer world, validate the inbound request.
+The responsibility of the `PaymentGateway.WebApi` is to expose the `Service` to the outer world, validate the inbound request.
 
 ### Available endpoints
 
