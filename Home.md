@@ -16,6 +16,7 @@ I've tried to keep the solution as simple as possible. The documentation is also
 * There is no validation between the cvv and the card number.
 * There is no validation for real currency codes, not existing currency codes will pass the validation.
 * There are no test cases simulating errors, like an unhandled exceptions or for timeout from the bank.
+* The api is not asynchronous at the moment.
 
 ## Extra mile bonus points
 
