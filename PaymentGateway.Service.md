@@ -12,7 +12,7 @@ Responsibility: Write and read from a repository, which is an `IDictionary<Guid,
 
 ##### `IBankClient` and its mock implementation 
 
-Responsibility: Provide and mocked implementation of the Bank, and make it interchangeable to a real implementation. 
+Responsibility: Provide a communication interface for the Bank, and make it interchangeable to a real implementation. 
 
 ##### `Payment`
 
