@@ -49,7 +49,7 @@ The GitHub repo is plugged in into Appveyor to build the solution, into CodeCov 
 
 * [x] Encryption
 
-https redirect is enabled on the solution
+https redirect is enabled on the solution even so, it would be nice to have encrypted the payload instead of the raw json 
 
 * [ ] Data storage
 
