@@ -2,17 +2,26 @@
 
 ## The approach 
 
-I solved this task as it a separate, closed service which has a single inbound interface, the WebApi and has communicates with one external service, the Acquiring Bank, via the IBankClient interface.
+I solved this task as it is a separate, closed service which has a single inbound interface, the WebApi and it communicates with one external service, the Acquiring Bank, via the IBankClient interface.
 
 To make the life easier and not get lost in the details, the mock implementation of the IBankClient will successfully accept every request if the requested amount is between 0.01 and 100 units and will not if it's out of this range.
 
 The solution can be broken down into two parts, the [PaymentGateway.WebApi](PaymentGateway.WebApi) and the [PaymentGateway.Service](PaymentGateway.Service)
 
-I've tried to keep the solution as simple as possible and use SRP. 
+I've tried to keep the solution as simple as possible. The documentation is also minimal as I believe the code should be self explaining. Here I'm just trying to write down my approach, but the code will tell the story of the solution.
+
+## Areas you feel could be improved
+
+* Not every type of debit/credit card types are handled, just the most common one.
+* There is no validation between the cvv and the card number.
+* There is no validation for real currency codes, not existing currency codes will pass the validation.
+* There are no test cases simulating errors, like an unhandled exceptions or for timeout from the bank.
 
 ## Extra mile bonus points
 
 * [ ] Application logging
+
+Originally I wanted to use the [AOP logging](https://github.com/dev-11/aop_logging) approach, but I had no time to figure how to use it with DI containers without making the code less readable.
 
 * [x] Application metrics
 
@@ -21,6 +30,8 @@ Default application metrics are available at the `/metrics` url in json, in the 
 * [ ] Containerization
 
 * [ ] Authentication
+
+Would be nice to have a bearer token with auth0.
 
 * [x] API client
 
@@ -36,7 +47,9 @@ The GitHub repo is plugged in into Appveyor to build the solution, into CodeCov 
 
 * [ ] Performance testing
 
-* [ ] Encryption
+* [x] Encryption
+
+https redirect is enabled on the solution
 
 * [ ] Data storage
 
