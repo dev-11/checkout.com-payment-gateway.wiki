@@ -15,7 +15,7 @@ I've tried to keep the solution as simple as possible. The documentation is also
 * Not every type of debit/credit card types are handled, just the most common one.
 * There is no validation between the cvv and the card number.
 * There is no validation for real currency codes, not existing currency codes will pass the validation.
-* There are no test cases simulating errors, like an unhandled exceptions or for timeout from the bank.
+* There are no test cases simulating errors, like unhandled exceptions or for timeout from the bank.
 
 ## Extra mile bonus points
 
