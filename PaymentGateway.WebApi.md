@@ -60,13 +60,13 @@ Sample response
 
 ##### `PaymentGateway.WebApi.Models` namespace.
 
-Responsibility: Separate the entities of the `PaymentGateway.Service` namespace from the outer world.
+Responsibility: Separates the entities of the `PaymentGateway.Service` namespace from the outer world.
 
 ##### `PaymentGateway.WebApi.Mappers` namespace.
 
-Responsibility: Make conversation between the dtos and the own entities of the Payment Gateway
+Responsibility: Makes conversation between the dtos and the own entities of the Payment Gateway
 
 ##### `PaymentGateway.WebApi.Validators` namespace.
 
-Responsibility: Validate the incoming requests.
+Responsibility: Validates the incoming requests.
 
