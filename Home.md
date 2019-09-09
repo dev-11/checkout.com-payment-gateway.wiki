@@ -22,7 +22,7 @@ I've tried to keep the solution as simple as possible. The documentation is also
 
 * [ ] Application logging
 
-Originally I wanted to use the [AOP logging](https://github.com/dev-11/aop_logging) approach, but I had no time to figure how to use it with DI containers without making the code less readable.
+Originally I wanted to use the [AOP logging](https://github.com/dev-11/aop_logging) approach, but had no time to figure out how to use it with DI containers without making the code less readable.
 
 * [x] Application metrics
 
